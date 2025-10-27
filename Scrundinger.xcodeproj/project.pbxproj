@@ -6,7 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1560B48E2EAA772C002F01B3 /* ThemeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1560B48D2EAA772C002F01B3 /* ThemeKit */; };
+		1560B4942EAA781F002F01B3 /* ThemeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1560B4932EAA781F002F01B3 /* ThemeKit */; };
+		1560B4B52EAAC6C2002F01B3 /* ThemeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1560B4B42EAAC6C2002F01B3 /* ThemeKit */; };
+		1560B4B82EAAC6DF002F01B3 /* TimerKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1560B4B72EAAC6DF002F01B3 /* TimerKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		1560B4B12EAAC691002F01B3 /* TimerKit */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = TimerKit; sourceTree = "<group>"; };
+		1560B4B22EAAC6A2002F01B3 /* ThemeKit */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = ThemeKit; sourceTree = "<group>"; };
 		156479A92EAA68CD00D4E67E /* Scrundinger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scrundinger.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -23,6 +32,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1560B48E2EAA772C002F01B3 /* ThemeKit in Frameworks */,
+				1560B4B82EAAC6DF002F01B3 /* TimerKit in Frameworks */,
+				1560B4942EAA781F002F01B3 /* ThemeKit in Frameworks */,
+				1560B4B52EAAC6C2002F01B3 /* ThemeKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +45,8 @@
 		156479A02EAA68CD00D4E67E = {
 			isa = PBXGroup;
 			children = (
+				1560B4B12EAAC691002F01B3 /* TimerKit */,
+				1560B4B22EAAC6A2002F01B3 /* ThemeKit */,
 				156479AB2EAA68CD00D4E67E /* Scrundinger */,
 				156479AA2EAA68CD00D4E67E /* Products */,
 			);
@@ -65,6 +80,10 @@
 			);
 			name = Scrundinger;
 			packageProductDependencies = (
+				1560B48D2EAA772C002F01B3 /* ThemeKit */,
+				1560B4932EAA781F002F01B3 /* ThemeKit */,
+				1560B4B42EAAC6C2002F01B3 /* ThemeKit */,
+				1560B4B72EAAC6DF002F01B3 /* TimerKit */,
 			);
 			productName = Scrundinger;
 			productReference = 156479A92EAA68CD00D4E67E /* Scrundinger.app */;
@@ -94,6 +113,10 @@
 			);
 			mainGroup = 156479A02EAA68CD00D4E67E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1560B4B32EAAC6C2002F01B3 /* XCLocalSwiftPackageReference "ThemeKit" */,
+				1560B4B62EAAC6DF002F01B3 /* XCLocalSwiftPackageReference "TimerKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 156479AA2EAA68CD00D4E67E /* Products */;
 			projectDirPath = "";
@@ -332,6 +355,36 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1560B4B32EAAC6C2002F01B3 /* XCLocalSwiftPackageReference "ThemeKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThemeKit;
+		};
+		1560B4B62EAAC6DF002F01B3 /* XCLocalSwiftPackageReference "TimerKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = TimerKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1560B48D2EAA772C002F01B3 /* ThemeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ThemeKit;
+		};
+		1560B4932EAA781F002F01B3 /* ThemeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ThemeKit;
+		};
+		1560B4B42EAAC6C2002F01B3 /* ThemeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ThemeKit;
+		};
+		1560B4B72EAAC6DF002F01B3 /* TimerKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TimerKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 156479A12EAA68CD00D4E67E /* Project object */;
 }

@@ -1,17 +1,15 @@
-//
-//  ScrundingerApp.swift
-//  Scrundinger
-//
-//  Created by Bruno Tavares de Moraes Russo on 23/10/2025.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct ScrundingerApp: App {
+    @State private var scrums = DailyScrum.sampleData
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ScrumsView()
         }
+				.modelContainer(for: DailyScrum.self)
+				
     }
 }
